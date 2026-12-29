@@ -113,6 +113,20 @@ To **uninstall**, you can run:
 
 ---
 
+## 🌐 Modern Dark Pro Ecosystem
+
+Match your entire development environment with the **Modern Dark Pro** theme family:
+
+| Tool | Repository | Description |
+| :--- | :--- | :--- |
+| **Zsh / Oh My Zsh (Capsule)** | [modern-dark-pro-capsule-ohmyzsh](https://github.com/dvigo/modern-dark-pro-capsule-ohmyzsh) | Capsule/pill-shaped Zsh prompt + [Live Playground](https://dvigo.github.io/modern-dark-pro-capsule-ohmyzsh/) |
+| **Zsh / Oh My Zsh (Classic)** | [modern-dark-pro-ohmyzsh](https://github.com/dvigo/modern-dark-pro-ohmyzsh) | Minimalist dark-mode Zsh prompt |
+| **Warp Terminal** | [modern-dark-pro-warp](https://github.com/dvigo/modern-dark-pro-warp) | Matching color schemes for Warp Terminal *(this repo)* |
+| **VS Code** | [modern-dark-pro](https://github.com/dvigo/modern-dark-pro) | High-contrast dark theme for Visual Studio Code |
+| **Zed Editor** | [modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | Theme family (Night, Monokai, Dracula) for Zed |
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
